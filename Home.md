@@ -2,6 +2,8 @@ Welcome to the AssetSuite wiki!
 
 # Overview
 
+Asset Suite is a simple library that should allow game engine developers to conviniently load assets, like images and meshes, from the hard drive into local memory, so then the developer can upload it to the GPU for further rendering. It should be convinient to use and easy to read, but it might not be the most performant, which shouldn not be too problematic for hobby programmers.
+
 # Interface
 Asset suite is a library that will allow you to load images and meshes, from the disc to local memory. The procedure is divided into three phases: loading from file, decoding and getting the result to the user. Both meshes and images have their own functions. The main functions are:
 * `MeshLoad` and `ImageLoad` - for loading assets from files
